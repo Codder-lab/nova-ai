@@ -3,7 +3,7 @@ import { initTRPC, TRPCError } from "@trpc/server";
 import { cache } from "react";
 import superjson from "superjson";
 
-export const createTRPCContext = {};
+export const createTRPCContext = () => ({});
 
 // Avoid exporting the entire t-object
 // since it's not very descriptive.
